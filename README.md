@@ -25,9 +25,14 @@ Threshold fitted at `μ + 3σ` of validation reconstruction errors — principle
 
 ## Demo
 
-<!-- Add screenshot or GIF here -->
-![Dashboard Demo](assets/demo.png)
+### Normal State
+![Normal State](Audio-%20anamoly%201.png)
 
+### Anomaly Detected
+![Anomaly Detected](audio%20anamoly%202.png)
+
+### Spectrogram Analysis
+![Spectrogram Analysis](Audio%20Anamoly%203.png)
 Upload a `.wav` file to the Streamlit dashboard to get:
 - Reconstruction error score and normal/anomaly classification
 - Live mel spectrogram visualization
